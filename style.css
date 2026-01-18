@@ -542,104 +542,7 @@
   opacity: 0.7;
 }
 
-// ----------------------------------------------
-// MQs
-//-----------------------------------------------
-//Smallest phone
-$mq-xsmall: 22em;
-//phone
-$mq-small: 32em;
-//Tablet
-$mq-med: 54em;
-//laptop
-$mq-large: 65em;
-//Past laptop
-$mq-xlarge: 91em;
-//Mid Size monitor
-$mq-xxlarge: 115em;
-//Thunderbold goes to 157em
-$mq-xxxlarge: 130em;
-
-$color-alpha: #00ffc8;
-$color-beta: #003a49;
-$color-white: #fff;
-$color-lightgrey: #f5f6f6;
-$color-midgrey: #a7a6a6;
-
-$ease-cb: cubic-bezier(.4, 0, .2, 1);
-$ease-cb-2: cubic-bezier(.19, 1, .22, 1);
-$ease-cb-3: cubic-bezier(.77, 0, .175, 1);
-
-$font-header: "Montserrat", Helvetica, sans-serif;
-$font-paragraph: "Montserrat", Georgia, serif;
-
-%font-links {
-  font-family: $font-header;
-  font-size: 0.8em;
-  font-weight: 400;
-  text-transform: uppercase;
-  letter-spacing: 0.2em;
-}
-
-
-//----------------------------------------------
-//  bg-overlay()
-//  Pseduo overlay element  
-//  @param: $bg_hex: [$color-dark] - hex value for rgba conversion
-//  @param: $bg_opacity:[0.6] - alpha transparency level
-//  @param: $top_layer: element or class name for higher z-index layer
-//----------------------------------------------
-@mixin bg-overlay($bg_hex: $color-dark, $opacity: 0.6) {
-  &:after {
-    z-index: 0;
-    content: '';
-    position: absolute;
-    top: 0;
-    left: 0;
-    height: 100%;
-    width: 100%;
-    opacity: $opacity;
-    background: $bg_hex;
-  }
-}
-
-//----------------------------------------------
-//  font-rwd
-//  Change font-size across breaks 
-//  @param: $font_sm  - at small
-//  @param: $font_med - at med break
-//  @param: $font_lg  - at Large break
-//  @param: $font_xl  - at Xlarge break  
-//----------------------------------------------
-@mixin font-rwd($sm: null, $med: null, $lg: null, $xl: null, $xxl: null) {
-  font-size: $sm;
-
-  @if $med {
-    @media(min-width: $mq-med) {
-      font-size: $med;
-    }
-  }
-
-  @if $lg {
-    @media(min-width: $mq-large) {
-      font-size: $lg;
-    }
-  }
-
-  @if $xl {
-    @media(min-width: $mq-xlarge) {
-      font-size: $xl;
-    }
-  }
-
-  @if $xxl {
-    @media(min-width: $mq-xxlarge) {
-      font-size: $xxl;
-    }
-  }
-}
-
-
+/* SCSS Code Removed */
 body {
   margin: 0;
   width: 100%;
@@ -670,4 +573,3 @@ a {
   background-color: transparent;
   outline: 0;
 }
-
